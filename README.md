@@ -20,7 +20,7 @@ Setup instructions:
 
 4. Run the agent:
    ```
-   uv run main.py
+   uv run lr_warmup_task.py
    ```
 
 ## Execution Modes
